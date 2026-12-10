@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alexander Mora. Analista de Mesa de Ayuda y Soporte TI. Atención a usuarios, gestión de incidencias y Jira Service Management.">
+<title>Alexander Mora | Mesa de Ayuda y Soporte TI</title>
+<style>
+:root{--navy:#06264b;--navy2:#0b3765;--orange:#f47708;--ink:#122b4b;--muted:#586d84;--pale:#edf4fb;--line:#dce6ef;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:10;min-height:56px;padding:0 max(3.5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:18px;background:var(--navy);color:#fff}
+.brand{font-size:21px;font-weight:800;white-space:nowrap}.brand span,.hero h1 span,footer span{color:#ff8615}
+.navlinks{display:flex;align-items:center;gap:clamp(12px,2.4vw,32px);flex-wrap:wrap}
+.navlinks a{font-size:13px;text-decoration:none;color:#f4f7fb;white-space:nowrap}
+.navlinks a:hover{color:#ffad5c}
+.navlinks .download{background:var(--orange);padding:9px 14px;border-radius:7px;font-weight:bold}
+.hero{position:relative;overflow:hidden;color:#fff;padding:42px max(7vw,25px);background:linear-gradient(90deg,rgba(4,30,59,.98) 0%,rgba(4,30,59,.94) 47%,rgba(4,30,59,.18) 100%),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero:before{content:"";position:absolute;left:0;top:0;width:6.2%;height:100%;background:var(--orange);clip-path:polygon(0 0,100% 0,0 100%)}
+.hero-inner{max-width:1120px;margin:auto;position:relative;display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:center;gap:28px}\n.hero-copy{min-width:0}.hero-photo{width:210px;height:230px;object-fit:cover;object-position:center 35%;border:4px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:0 12px 30px #001a3380}
+.hero h1{font-size:clamp(40px,5.5vw,62px);line-height:1.04;margin:0 0 5px}
+.hero h2{font-size:clamp(19px,2.2vw,24px);margin:0 0 8px;color:#f3f6fa}
+.hero-tags{font-size:15px;color:#e5edf6;margin:8px 0}
+.hero p{max-width:590px;margin:9px 0 0;color:#f0f4f9}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 17px;border:1px solid #fff;border-radius:8px;text-decoration:none;font-weight:bold;color:#fff}
+.btn.primary{background:var(--orange);border-color:var(--orange)}
+main{max-width:1180px;margin:auto;padding:16px 28px 34px}
+section{padding:18px 0;scroll-margin-top:70px}
+.section-title{display:flex;align-items:center;gap:12px;margin:0 0 15px}
+.number{border-left:5px solid var(--orange);padding-left:12px;color:var(--navy);font-weight:bold;font-size:14px}
+h3.section-heading{margin:0;color:var(--navy);font-size:27px;line-height:1.2}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:center}
+.about-copy{margin:0;font-size:15px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);background:var(--pale);border-radius:12px;padding:14px 8px}
+.value{text-align:center;padding:3px 10px;border-right:1px solid #cddbe9}.value:last-child{border:0}
+.value .ico{font-size:25px;color:#1470d6}.value strong{display:block;color:var(--navy);font-size:13px;line-height:1.2;margin:4px 0}.value span{font-size:12px}
+.timeline{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center}
+.jobs{position:relative;padding-left:28px}
+.jobs:before{content:"";position:absolute;left:8px;top:12px;bottom:15px;width:2px;background:var(--orange)}
+.job{position:relative;display:grid;grid-template-columns:minmax(112px,145px) minmax(0,1fr);gap:16px;margin:0 0 16px;align-items:start}
+.job:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--orange)}
+.job time{font-size:13px;white-space:normal;color:var(--navy);line-height:1.35;overflow-wrap:anywhere}
+.job>div{min-width:0}
+.job h4{margin:0;color:var(--navy);font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.job p{margin:3px 0 0;font-size:13px;color:#334d69;overflow-wrap:anywhere}
+.quote{min-height:170px;border-radius:10px;background:linear-gradient(90deg,rgba(4,30,59,.18),rgba(4,30,59,.88)),url('https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1000&q=85') center/cover;display:flex;align-items:flex-end;justify-content:flex-end;padding:18px}
+.quote div{max-width:230px;background:var(--navy);color:#fff;padding:16px;border-radius:8px}
+.quote strong{font-size:20px;display:block}.quote span{color:#ff8615;font-size:28px}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.project{border:1px solid var(--line);border-radius:10px;padding:17px 18px;background:#fff;box-shadow:0 3px 14px #0b31500a}
+.project .ico{font-size:25px;color:#1470d6}.project h4{margin:6px 0;color:var(--navy);font-size:15px}.project p{margin:0;font-size:13px;color:#334d69}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.tags span{font-size:11px;color:#1763b7;background:#edf5ff;border-radius:18px;padding:4px 9px}
+.skills{display:flex;gap:8px;flex-wrap:wrap}.skills span{background:#edf4fb;border-radius:18px;padding:6px 13px;font-size:13px;color:#163d70}
+.contact-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.contact-row a{text-decoration:none;font-weight:bold;font-size:13px;color:var(--navy)}
+footer{background:var(--navy);color:#e8eef5;padding:17px max(4vw,22px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){nav{padding:12px 18px;align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.hero{padding:42px 25px 42px 50px}.about-grid,.timeline{grid-template-columns:1fr}.quote{min-height:130px}.project-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){main{padding:12px 17px 28px}.hero{padding:38px 20px 38px 34px}.hero h1{font-size:42px}.hero-tags{line-height:1.8}.job{grid-template-columns:1fr;gap:2px}.job time{font-weight:bold}.values{grid-template-columns:1fr 1fr;gap:12px}.value:nth-child(2){border-right:0}.value:nth-child(3),.value:nth-child(4){border-top:1px solid #cddbe9;padding-top:12px}.project-grid{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:1px}.job time{font-weight:bold}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">Alexander <span>Mora</span></div>
+  <div class="navlinks">
+    <a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#conocimientos">Conocimientos</a><a href="#contacto">Contacto</a>
+    <a class="download" href="CV_Alexander_Mora_Mesa_de_Ayuda.pdf" download>↓ Descargar CV</a>
+  </div>
+</nav>
+<header class="hero" id="inicio">
+ <div class="hero-inner">
+  <h1>Alexander <span>Mora</span></h1>
+  <h2>Analista de Mesa de Ayuda y Soporte TI</h2>
+  <div class="hero-tags">Atención a usuarios &nbsp;·&nbsp; Gestión de incidencias &nbsp;·&nbsp; Jira Service Management</div>
+  <div class="hero-tags">Análisis de problemas &nbsp;·&nbsp; Configuración y mejora de procesos de atención</div>
+  <p>Profesional con experiencia en atención a usuarios, gestión de requerimientos y soporte operativo. Con conocimientos de Jira Service Management, configuración de flujos, automatizaciones y administración de información.</p>
+  <div class="actions"><a class="btn primary" href="mailto:morasacho@gmail.com">✉ Contactar</a><a class="btn" href="https://www.linkedin.com/in/alexander-mora-b-a06730160/" target="_blank" rel="noopener">in&nbsp; Ver LinkedIn</a></div>
+ </div>
+</header>
+<main>
+<section id="sobre-mi">
+ <div class="section-title"><span class="number">01</span><h3 class="section-heading">Sobre mí</h3></div>
+ <div class="about-grid">
+  <p class="about-copy">Experiencia en soporte y atención a usuarios, seguimiento de incidencias y solicitudes, gestión de información y coordinación con distintas áreas. He trabajado con herramientas de gestión y colaboración, y participado en la configuración y optimización de Jira Service Management. Me enfoco en ofrecer una atención clara, mantener la trazabilidad de los tickets y contribuir a la mejora continua del servicio.</p>
+  <div class="values">
+   <div class="value"><div class="ico">♟</div><strong>Enfoque en el usuario</strong><span>Atención cercana y práctica</span></div>
+   <div class="value"><div class="ico">⚙</div><strong>Mejora continua</strong><span>Optimización de procesos</span></div>
+   <div class="value"><div class="ico">⇄</div><strong>Trabajo en equipo</strong><span>Colaboración entre áreas</span></div>
+   <div class="value"><div class="ico">▥</div><strong>Orientado a resultados</strong><span>Seguimiento y trazabilidad</span></div>
+  </div>
+ </div>
+</section>
+<section id="experiencia">
+ <div class="section-title"><span class="number">02</span><h3 class="section-heading">Experiencia</h3></div>
+ <div class="timeline">
+  <div class="jobs">
+   <article class="job"><time>Ago. 2023 – Nov. 2025</time><div><h4>TSOFT GLOBAL · Analista Administrativo y Metodologías Ágiles</h4><p>Elaboración de reportes en Excel y Power BI, coordinación de información, preparación de informes para comités y capacitación de equipos en Jira y metodologías ágiles.</p></div></article>
+   <article class="job"><time>Nov. 2022 – Jul. 2023</time><div><h4>M&amp;B SHIPPING S.L. · Auxiliar Administrativo</h4><p>Gestión y digitalización documental, coordinación de agendas, atención a clientes internos y externos, seguimiento de solicitudes y apoyo en facturación.</p></div></article>
+   <article class="job"><time>Jun. 2022 – Oct. 2022</time><div><h4>ADECCO · Teleoperador</h4><p>Atención directa a clientes, resolución de consultas y reclamaciones, seguimiento de solicitudes y gestión de un volumen elevado de llamadas.</p></div></article>
+   <article class="job"><time>Ene. 2019 – Jun. 2022</time><div><h4>FALABELLA · Analista Administrativo</h4><p>Soporte administrativo a proyectos, elaboración de reportes, gestión documental en Confluence y coordinación de accesos y actualización de información en HubSpot CRM.</p></div></article>
+  </div>
+  <div class="quote"><div><span>“</span><strong>Soporte TI</strong>Soluciones que conectan personas</div></div>
+ </div>
+</section>
+<section id="proyectos">
+ <div class="section-title"><span class="number">03</span><h3 class="section-heading">Proyectos destacados</h3></div>
+ <div class="project-grid">
+  <article class="project"><div class="ico">☏</div><h4>Mejora de procesos de Mesa de Ayuda</h4><p>Configuración y ajuste de esquemas, pantallas y flujos de trabajo para organizar la atención de solicitudes e incidencias en Jira Service Management.</p><div class="tags"><span>Procesos</span><span>Tickets</span><span>Workflows</span></div></article>
+  <article class="project"><div class="ico">✣</div><h4>Automatizaciones y validaciones</h4><p>Configuración de reglas, condiciones, validaciones y acciones para apoyar la gestión, el enrutamiento y la actualización de tickets.</p><div class="tags"><span>Automatizaciones</span><span>Reglas</span><span>Validaciones</span></div></article>
+  <article class="project"><div class="ico">▤</div><h4>Catálogo de servicios y tipologías</h4><p>Configuración de tipologías y formularios vinculados a categorías de servicio, con campos y validaciones para mejorar la clasificación y trazabilidad.</p><div class="tags"><span>Assets</span><span>Formularios</span><span>Tipologías</span></div></article>
+ </div>
+</section>
+<section id="conocimientos">
+ <div class="section-title"><span class="number">04</span><h3 class="section-heading">Conocimientos técnicos</h3></div>
+ <div class="skills"><span>Jira</span><span>Jira Service Management</span><span>Confluence</span><span>Assets</span><span>Automatizaciones</span><span>Workflows</span><span>Permisos y accesos</span><span>Windows</span><span>Microsoft 365</span><span>Power BI</span><span>Excel</span><span>HubSpot CRM</span><span>Trello</span><span>Atención a usuarios</span></div>
+</section>
+<section id="formacion">
+ <div class="section-title"><span class="number">05</span><h3 class="section-heading">Formación e idiomas</h3></div>
+ <div class="about-grid">
+  <div><p><strong>TSU en Mercadeo y Comercialización</strong> · ISUM</p><p><strong>Diplomado en Mercadeo y Negocios</strong> · Universidad Metropolitana</p><p><strong>Formación complementaria:</strong> Metodologías Ágiles, Servicios Administrativos Generales, Power BI Experience, Marketing y Comunicación.</p></div>
+  <div><p><strong>Español:</strong> nativo</p><p><strong>Inglés:</strong> B1+</p></div>
+ </div>
+</section>
+<section id="contacto">
+ <div class="section-title"><span class="number">06</span><h3 class="section-heading">Contacto</h3></div>
+ <div class="contact-row"><a href="mailto:morasacho@gmail.com">✉ morasacho@gmail.com</a><a href="https://www.linkedin.com/in/alexander-mora-b-a06730160/" target="_blank" rel="noopener">in&nbsp; linkedin.com/in/alexander-mora-b-a06730160</a><span>⌖ Madrid, España</span></div>
+</section>
+</main>
+<footer><strong>Alexander <span>Mora</span></strong><span>Analista de Mesa de Ayuda y Soporte TI</span><small>Soluciones reales para equipos reales</small></footer>
+</body></html>
